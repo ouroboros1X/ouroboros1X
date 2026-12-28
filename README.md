@@ -1,11 +1,15 @@
 <p align="center">
-  <img src="assets/cyanotype.svg" alt="Vinayak Dhemare — Full Stack & DevOps Engineer" width="100%" />
+  <img src="https://raw.githubusercontent.com/ouroboros1X/ouroboros1X/main/assets/cyanotype.svg" alt="Vinayak Dhemare — Full Stack & DevOps Engineer" width="100%" />
 </p>
 
 <p align="center">
   <b>Full Stack & DevOps Engineer</b> · India
   <br />
   Building scalable web systems, cloud infrastructure, and exploring AI from the ground up.
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ouroboros1X&label=Profile%20views&color=145b83&style=flat" alt="Profile views" />
 </p>
 
 <p align="center">
