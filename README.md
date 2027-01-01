@@ -1,6 +1,6 @@
 <img src="./batman-shelf.gif" width="100%" alt="Late-night coding by a rainy window, with a spinning record, a Linkin Park sleeve and a small Batman emblem on the shelf." />
 
-I'm **Vinayak Dhemare**, a Full-Stack & DevOps Engineer based in Pune, India. I build web applications with React and Node.js, automate deployments, and manage cloud infrastructure on AWS and GCP. I care about reliable systems, practical problem-solving, and sharing what I learn with the developer community.
+I'm **Vinayak Dhemare**, a Full-Stack & DevOps Engineer based in India. I build web applications with React and Node.js, automate deployments, and manage cloud infrastructure on AWS and GCP. I care about reliable systems, practical problem-solving, and sharing what I learn with the developer community.
 
 ## Selected builds
 
