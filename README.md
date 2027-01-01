@@ -10,9 +10,13 @@
 
 **Somewhere between a terminal and one more attempt.**
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2800&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=BUILD...+BUILD...+BUILD...;From+transformer+internals+to+interactive+worlds;One+more+idea.+One+more+commit." alt="Animated introduction: Build. From transformer internals to interactive worlds. One more commit." />
+
 <br>
 
-` C++ ` &nbsp; ` TypeScript ` &nbsp; ` AI tooling ` &nbsp; ` 3D interfaces `
+<a href="https://skillicons.dev">
+<img src="https://skillicons.dev/icons?i=cpp,ts,react,threejs,nodejs,git,github,linux&amp;theme=dark&amp;perline=8" alt="C++, TypeScript, React, Three.js, Node.js, Git, GitHub, Linux" />
+</a>
 
 <br>
 
@@ -62,6 +66,17 @@ OpenAnatomy: an anatomy learning platform for navigating structures, peeling bac
 ---
 
 <div align="center">
+
+<br>
+
+### `03 / the commit trail`
+
+<a href="https://github.com/ouroboros1X?tab=repositories">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ouroboros1X&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;icon_color=58A6FF&amp;rank_icon=github" alt="Vinayak's public GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ouroboros1X&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF" alt="Most-used languages across public repositories" />
+</a>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ouroboros1X&amp;bg_color=0d1117&amp;color=8b949e&amp;line=58a6ff&amp;point=c9d1d9&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 
 <br>
 
